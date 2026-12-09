@@ -55,3 +55,9 @@ SMOKE_URL=http://localhost:8000 pytest -m smoke     # smoke tests against a runn
 Process: `CONTRIBUTING.md` · decisions: `docs/adr/` · test plan and report: `docs/qa/` · status: `docs/status-report.md`.
 
 Legacy v1.0 scripts (thesis reproduction, random split) are in `scripts/legacy_v1/`.
+
+Journal article results (random split, PCA components chosen by 5-fold CV on train, team-swap augmentation on train only):
+
+```bash
+python scripts/run_experiments_cv.py --json-60 data/match_prediction_60_days_31_july.json --json-90 data/match_prediction_90_days_31_july.json
+```
